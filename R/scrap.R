@@ -18,7 +18,8 @@
 #' }
 #'
 #' @export
-#' @importFrom rvest html_nodes html_text %>%
+#' @importFrom rvest html_nodes html_text
+#' @importFrom magrittr %>%
 #' @importFrom xml2 read_html
 #' @importFrom stringr str_replace_all str_trim
 #' @importFrom robotstxt paths_allowed
