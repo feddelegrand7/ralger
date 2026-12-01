@@ -23,7 +23,7 @@
 #' }
 #'
 #' @export
-#' @importFrom rvest html_nodes html_attr html_text %>%
+#' @importFrom rvest html_nodes html_attr html_text
 #' @importFrom xml2 read_html
 #' @importFrom robotstxt paths_allowed
 #' @importFrom crayon green
